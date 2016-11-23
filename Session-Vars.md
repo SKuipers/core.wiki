@@ -1,5 +1,6 @@
 All session variables currently used in Gibbon v13:
-
+```
+(137 variables)
 $_SESSION[$guid]['absolutePath']
 $_SESSION[$guid]['absoluteURL']
 $_SESSION[$guid]['action']
@@ -137,3 +138,4 @@ $_SESSION[$guid]['viewCalendarSchool']
 $_SESSION[$guid]['viewCalendarSpaceBooking']
 $_SESSION[$guid]['webLink']
 $_SESSION[$guid]['website']
+```
