@@ -146,7 +146,7 @@ class FooBar
 - Use camelCase, not underscores, for variable, function and method names, arguments;
 - Use underscores for option names and parameter names;
 - Use namespaces for all classes;
-- Prefix abstract classes with Abstract. Please note some early Symfony classes do not follow this convention and have not been renamed for backward compatibility reasons. However all new abstract classes must follow this naming convention;
+- Prefix abstract classes with Abstract;
 - Suffix interfaces with Interface;
 - Suffix traits with Trait;
 - Suffix exceptions with Exception;
