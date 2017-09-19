@@ -11,17 +11,3 @@ Codeception involves integration testing and makes use of a database connection;
 ```php
 $testEnvironment = 'codeception';
 ```
-
-The following optional configuration may also be added:
-
-```php
-// Define a test environment (default is http://localhost)
-$testURL = 'http://localhost';
-
-// Set a test database connection (otherwise defaults to the main database connection)
-$testDatabaseServer="localhost";
-$testDatabaseUsername="username";
-$testDatabasePassword='password';
-$testDatabaseName="gibbon";
-```
-For more information about creating and running tests see https://phpunit.de and http://codeception.com
